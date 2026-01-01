@@ -1,0 +1,422 @@
+2026-01-01 11:39:55 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 11:42:29 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 11:42:29 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 11:42:42 | INFO     | middleware:dispatch:16 - [1909699583280] GET /docs - Client: 127.0.0.1
+2026-01-01 11:42:42 | INFO     | middleware:dispatch:32 - [1909699583280] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 11:42:42 | INFO     | middleware:dispatch:16 - [1909699065040] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 11:42:42 | INFO     | middleware:dispatch:32 - [1909699065040] Completed - Status: 200 - Duration: 0.030s
+2026-01-01 11:42:57 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 11:43:18 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 11:43:18 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 11:46:04 | INFO     | middleware:dispatch:16 - [2749753597232] GET /docs - Client: 127.0.0.1
+2026-01-01 11:46:04 | INFO     | middleware:dispatch:32 - [2749753597232] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 11:46:04 | INFO     | middleware:dispatch:16 - [2749753770064] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 11:46:04 | INFO     | middleware:dispatch:32 - [2749753770064] Completed - Status: 200 - Duration: 0.029s
+2026-01-01 11:47:03 | INFO     | middleware:dispatch:16 - [2749753770384] GET /docs - Client: 127.0.0.1
+2026-01-01 11:47:03 | INFO     | middleware:dispatch:32 - [2749753770384] Completed - Status: 200 - Duration: 0.000s
+2026-01-01 11:47:04 | INFO     | middleware:dispatch:16 - [2749753585616] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 11:47:04 | INFO     | middleware:dispatch:32 - [2749753585616] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 11:48:33 | INFO     | middleware:dispatch:16 - [2749753588352] POST /auth/register - Client: 127.0.0.1
+2026-01-01 11:48:33 | INFO     | middleware:dispatch:32 - [2749753588352] Completed - Status: 422 - Duration: 0.020s
+2026-01-01 11:49:04 | INFO     | middleware:dispatch:16 - [2749753209008] POST /auth/register - Client: 127.0.0.1
+2026-01-01 11:49:04 | INFO     | middleware:dispatch:32 - [2749753209008] Completed - Status: 422 - Duration: 0.002s
+2026-01-01 11:49:51 | INFO     | middleware:dispatch:16 - [2749754186464] GET /docs - Client: 127.0.0.1
+2026-01-01 11:49:51 | INFO     | middleware:dispatch:32 - [2749754186464] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 11:49:51 | INFO     | middleware:dispatch:16 - [2749754192720] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 11:49:51 | INFO     | middleware:dispatch:32 - [2749754192720] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 11:50:33 | INFO     | middleware:dispatch:16 - [2749753861456] POST /auth/register - Client: 127.0.0.1
+2026-01-01 11:50:33 | INFO     | routers.auth:register:206 - User registered: abhi
+2026-01-01 11:50:33 | INFO     | middleware:dispatch:32 - [2749753861456] Completed - Status: 200 - Duration: 0.229s
+2026-01-01 11:50:45 | INFO     | middleware:dispatch:16 - [2749753863760] POST /auth/login - Client: 127.0.0.1
+2026-01-01 11:50:45 | INFO     | routers.auth:login:244 - User logged in: abhi
+2026-01-01 11:50:45 | INFO     | middleware:dispatch:32 - [2749753863760] Completed - Status: 200 - Duration: 0.133s
+2026-01-01 11:50:51 | INFO     | middleware:dispatch:16 - [2749754262304] GET /auth/me - Client: 127.0.0.1
+2026-01-01 11:50:51 | INFO     | middleware:dispatch:32 - [2749754262304] Completed - Status: 401 - Duration: 0.002s
+2026-01-01 11:51:23 | INFO     | middleware:dispatch:16 - [2749753815552] GET /auth/me - Client: 127.0.0.1
+2026-01-01 11:51:23 | INFO     | middleware:dispatch:32 - [2749753815552] Completed - Status: 200 - Duration: 0.008s
+2026-01-01 11:51:32 | INFO     | middleware:dispatch:16 - [2749754221168] POST /files/upload/ - Client: 127.0.0.1
+2026-01-01 11:51:32 | INFO     | routers.files:upload_file:49 - File uploaded: p10.jpg by abhi
+2026-01-01 11:51:32 | INFO     | middleware:dispatch:32 - [2749754221168] Completed - Status: 200 - Duration: 0.052s
+2026-01-01 11:51:44 | INFO     | middleware:dispatch:16 - [2749754806064] POST /files/upload-multiple/ - Client: 127.0.0.1
+2026-01-01 11:51:44 | INFO     | middleware:dispatch:32 - [2749754806064] Completed - Status: 200 - Duration: 0.051s
+2026-01-01 11:51:49 | INFO     | middleware:dispatch:16 - [2749753550880] GET /files/list/ - Client: 127.0.0.1
+2026-01-01 11:51:49 | INFO     | middleware:dispatch:32 - [2749753550880] Completed - Status: 200 - Duration: 0.014s
+2026-01-01 11:52:03 | INFO     | middleware:dispatch:16 - [2749753956048] GET /files/files/2 - Client: 127.0.0.1
+2026-01-01 11:52:03 | INFO     | middleware:dispatch:32 - [2749753956048] Completed - Status: 200 - Duration: 0.008s
+2026-01-01 11:52:08 | INFO     | middleware:dispatch:16 - [2749753957584] GET /admin/users - Client: 127.0.0.1
+2026-01-01 11:52:08 | INFO     | middleware:dispatch:32 - [2749753957584] Completed - Status: 403 - Duration: 0.005s
+2026-01-01 11:52:20 | INFO     | middleware:dispatch:16 - [2749754860032] GET /docs - Client: 127.0.0.1
+2026-01-01 11:52:20 | INFO     | middleware:dispatch:32 - [2749754860032] Completed - Status: 200 - Duration: 0.000s
+2026-01-01 11:52:20 | INFO     | middleware:dispatch:16 - [2749754122224] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 11:52:20 | INFO     | middleware:dispatch:32 - [2749754122224] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 12:04:02 | INFO     | middleware:dispatch:16 - [2749754653296] POST /auth/login - Client: 127.0.0.1
+2026-01-01 12:04:02 | INFO     | routers.auth:login:244 - User logged in: admin
+2026-01-01 12:04:02 | INFO     | middleware:dispatch:32 - [2749754653296] Completed - Status: 200 - Duration: 0.118s
+2026-01-01 12:04:19 | INFO     | middleware:dispatch:16 - [2749752195696] GET /admin/users - Client: 127.0.0.1
+2026-01-01 12:04:19 | INFO     | routers.admin:list_users:25 - Admin admin listed users
+2026-01-01 12:04:19 | INFO     | middleware:dispatch:32 - [2749752195696] Completed - Status: 200 - Duration: 0.020s
+2026-01-01 12:04:30 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:08:29 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:08:29 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:09:26 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:09:26 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:10:14 | INFO     | middleware:dispatch:16 - [2081419746944] GET /docs - Client: 127.0.0.1
+2026-01-01 12:10:14 | INFO     | middleware:dispatch:32 - [2081419746944] Completed - Status: 200 - Duration: 0.002s
+2026-01-01 12:10:14 | INFO     | middleware:dispatch:16 - [2081419985936] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 12:10:14 | INFO     | middleware:dispatch:32 - [2081419985936] Completed - Status: 200 - Duration: 0.079s
+2026-01-01 12:10:35 | INFO     | middleware:dispatch:16 - [2081419995856] POST /auth/login - Client: 127.0.0.1
+2026-01-01 12:10:35 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 12:10:35 | INFO     | routers.auth:login:310 - User logged in: abhi
+2026-01-01 12:10:35 | INFO     | middleware:dispatch:32 - [2081419995856] Completed - Status: 200 - Duration: 0.156s
+2026-01-01 12:10:55 | INFO     | middleware:dispatch:16 - [2081419816912] GET /files/list/ - Client: 127.0.0.1
+2026-01-01 12:10:55 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:10:55 | INFO     | middleware:dispatch:32 - [2081419816912] Completed - Status: 200 - Duration: 0.050s
+2026-01-01 12:11:11 | INFO     | middleware:dispatch:16 - [2081419819648] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:11:11 | INFO     | routers.auth:register:267 - User registered: dev
+2026-01-01 12:11:11 | INFO     | middleware:dispatch:32 - [2081419819648] Completed - Status: 200 - Duration: 0.152s
+2026-01-01 12:16:52 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:18:44 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:27:04 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 12:27:06 | INFO     | middleware:dispatch:16 - [2176025470896] GET / - Client: 127.0.0.1
+2026-01-01 12:27:06 | INFO     | middleware:dispatch:32 - [2176025470896] Completed - Status: 200 - Duration: 0.003s
+2026-01-01 12:27:08 | INFO     | middleware:dispatch:16 - [2176025839248] GET /favicon.ico - Client: 127.0.0.1
+2026-01-01 12:27:08 | INFO     | middleware:dispatch:32 - [2176025839248] Completed - Status: 404 - Duration: 0.001s
+2026-01-01 12:27:10 | INFO     | middleware:dispatch:16 - [2176025840528] GET /docs - Client: 127.0.0.1
+2026-01-01 12:27:10 | INFO     | middleware:dispatch:32 - [2176025840528] Completed - Status: 200 - Duration: 0.000s
+2026-01-01 12:27:10 | INFO     | middleware:dispatch:16 - [2176025785184] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 12:27:10 | INFO     | middleware:dispatch:32 - [2176025785184] Completed - Status: 200 - Duration: 0.037s
+2026-01-01 12:28:08 | INFO     | middleware:dispatch:16 - [2176025786400] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:28:08 | INFO     | middleware:dispatch:32 - [2176025786400] Completed - Status: 422 - Duration: 0.043s
+2026-01-01 12:28:21 | INFO     | middleware:dispatch:16 - [2176024787952] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:28:21 | INFO     | middleware:dispatch:32 - [2176024787952] Completed - Status: 422 - Duration: 0.002s
+2026-01-01 12:28:29 | INFO     | middleware:dispatch:16 - [2176026403408] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:28:29 | INFO     | middleware:dispatch:32 - [2176026403408] Completed - Status: 400 - Duration: 0.037s
+2026-01-01 12:28:48 | INFO     | middleware:dispatch:16 - [2176026409936] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:28:48 | INFO     | routers.auth:register:306 - User registered: kishan
+2026-01-01 12:28:48 | INFO     | middleware:dispatch:32 - [2176026409936] Completed - Status: 200 - Duration: 0.117s
+2026-01-01 12:31:25 | INFO     | middleware:dispatch:16 - [2176027936080] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:31:25 | INFO     | middleware:dispatch:32 - [2176027936080] Completed - Status: 422 - Duration: 0.001s
+2026-01-01 12:31:34 | INFO     | middleware:dispatch:16 - [2176027939152] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:31:34 | INFO     | routers.auth:register:306 - User registered: kiran
+2026-01-01 12:31:34 | INFO     | middleware:dispatch:32 - [2176027939152] Completed - Status: 200 - Duration: 0.117s
+2026-01-01 12:32:22 | INFO     | middleware:dispatch:16 - [2176028059088] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:32:22 | INFO     | routers.auth:register:306 - User registered: parth
+2026-01-01 12:32:22 | INFO     | middleware:dispatch:32 - [2176028059088] Completed - Status: 200 - Duration: 0.104s
+2026-01-01 12:32:37 | INFO     | middleware:dispatch:16 - [2176028062208] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:32:37 | INFO     | routers.auth:register:306 - User registered: alaukik
+2026-01-01 12:32:37 | INFO     | middleware:dispatch:32 - [2176028062208] Completed - Status: 200 - Duration: 0.131s
+2026-01-01 12:32:57 | INFO     | middleware:dispatch:16 - [2176026443152] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:32:57 | INFO     | middleware:dispatch:32 - [2176026443152] Completed - Status: 400 - Duration: 0.013s
+2026-01-01 12:33:09 | INFO     | middleware:dispatch:16 - [2176026438224] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:33:09 | INFO     | routers.auth:register:306 - User registered: jaypal
+2026-01-01 12:33:09 | INFO     | middleware:dispatch:32 - [2176026438224] Completed - Status: 200 - Duration: 0.135s
+2026-01-01 12:33:58 | INFO     | middleware:dispatch:16 - [2176025311744] POST /auth/register - Client: 127.0.0.1
+2026-01-01 12:33:58 | INFO     | routers.auth:register:306 - User registered: kuldip
+2026-01-01 12:33:58 | INFO     | middleware:dispatch:32 - [2176025311744] Completed - Status: 200 - Duration: 0.103s
+2026-01-01 12:34:26 | INFO     | middleware:dispatch:16 - [2176023362064] POST /auth/login - Client: 127.0.0.1
+2026-01-01 12:34:26 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 12:34:26 | INFO     | routers.auth:login:349 - User logged in: kuldip
+2026-01-01 12:34:26 | INFO     | middleware:dispatch:32 - [2176023362064] Completed - Status: 200 - Duration: 0.120s
+2026-01-01 12:34:35 | INFO     | middleware:dispatch:16 - [2176026041168] POST /files/upload-multiple/ - Client: 127.0.0.1
+2026-01-01 12:34:35 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:34:35 | INFO     | middleware:dispatch:32 - [2176026041168] Completed - Status: 200 - Duration: 0.050s
+2026-01-01 12:35:01 | INFO     | middleware:dispatch:16 - [2176028212080] POST /auth/login - Client: 127.0.0.1
+2026-01-01 12:35:01 | INFO     | middleware:dispatch:32 - [2176028212080] Completed - Status: 401 - Duration: 0.118s
+2026-01-01 12:35:14 | INFO     | middleware:dispatch:16 - [2176027284720] POST /auth/login - Client: 127.0.0.1
+2026-01-01 12:35:14 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 12:35:14 | INFO     | routers.auth:login:349 - User logged in: jaypal
+2026-01-01 12:35:14 | INFO     | middleware:dispatch:32 - [2176027284720] Completed - Status: 200 - Duration: 0.166s
+2026-01-01 12:35:21 | INFO     | middleware:dispatch:16 - [2176028178096] POST /files/upload-multiple/ - Client: 127.0.0.1
+2026-01-01 12:35:21 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:35:21 | INFO     | middleware:dispatch:32 - [2176028178096] Completed - Status: 200 - Duration: 0.096s
+2026-01-01 12:35:38 | INFO     | middleware:dispatch:16 - [2176022504112] GET /docs - Client: 127.0.0.1
+2026-01-01 12:35:38 | INFO     | middleware:dispatch:32 - [2176022504112] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 12:35:39 | INFO     | middleware:dispatch:16 - [2176028174736] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 12:35:39 | INFO     | middleware:dispatch:32 - [2176028174736] Completed - Status: 200 - Duration: 0.003s
+2026-01-01 12:35:53 | INFO     | middleware:dispatch:16 - [2176025073200] POST /files/upload-multiple/ - Client: 127.0.0.1
+2026-01-01 12:35:53 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:35:53 | INFO     | middleware:dispatch:32 - [2176025073200] Completed - Status: 200 - Duration: 0.169s
+2026-01-01 12:36:00 | INFO     | middleware:dispatch:16 - [2176028469648] GET /files/list/ - Client: 127.0.0.1
+2026-01-01 12:36:00 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:36:01 | INFO     | middleware:dispatch:32 - [2176028469648] Completed - Status: 200 - Duration: 0.037s
+2026-01-01 12:36:08 | INFO     | middleware:dispatch:16 - [2176028178096] GET /admin/users - Client: 127.0.0.1
+2026-01-01 12:36:08 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:36:08 | INFO     | middleware:dispatch:32 - [2176028178096] Completed - Status: 403 - Duration: 0.005s
+2026-01-01 12:36:29 | INFO     | middleware:dispatch:16 - [2176025082800] POST /auth/login - Client: 127.0.0.1
+2026-01-01 12:36:29 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 12:36:29 | INFO     | routers.auth:login:349 - User logged in: admin
+2026-01-01 12:36:29 | INFO     | middleware:dispatch:32 - [2176025082800] Completed - Status: 200 - Duration: 0.114s
+2026-01-01 12:36:33 | INFO     | middleware:dispatch:16 - [2176028174736] GET /files/list/ - Client: 127.0.0.1
+2026-01-01 12:36:33 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:36:33 | INFO     | middleware:dispatch:32 - [2176028174736] Completed - Status: 200 - Duration: 0.009s
+2026-01-01 12:36:44 | INFO     | middleware:dispatch:16 - [2176028174096] GET /admin/users/2 - Client: 127.0.0.1
+2026-01-01 12:36:44 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 12:36:44 | INFO     | routers.admin:get_user:56 - Admin admin viewed user abhi
+2026-01-01 12:36:44 | INFO     | middleware:dispatch:32 - [2176028174096] Completed - Status: 200 - Duration: 0.020s
+2026-01-01 12:36:49 | INFO     | middleware:dispatch:16 - [2176026135120] GET /docs - Client: 127.0.0.1
+2026-01-01 12:36:49 | INFO     | middleware:dispatch:32 - [2176026135120] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 12:36:49 | INFO     | middleware:dispatch:16 - [2176028175536] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 12:36:49 | INFO     | middleware:dispatch:32 - [2176028175536] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 14:06:15 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:06:40 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:07:08 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:08:03 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:08:29 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:09:12 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:09:21 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:12:46 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:13:19 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:13:21 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:17:32 | INFO     | middleware:dispatch:16 - [2027004473904] GET /docs - Client: 127.0.0.1
+2026-01-01 14:17:32 | INFO     | middleware:dispatch:32 - [2027004473904] Completed - Status: 200 - Duration: 0.005s
+2026-01-01 14:17:32 | INFO     | middleware:dispatch:16 - [2027004326160] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 14:17:32 | INFO     | middleware:dispatch:32 - [2027004326160] Completed - Status: 200 - Duration: 0.223s
+2026-01-01 14:18:14 | INFO     | middleware:dispatch:16 - [2027005107472] POST /auth/login - Client: 127.0.0.1
+2026-01-01 14:18:14 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 14:18:14 | INFO     | routers.auth:login:349 - User logged in: abhi
+2026-01-01 14:18:14 | INFO     | middleware:dispatch:32 - [2027005107472] Completed - Status: 200 - Duration: 0.293s
+2026-01-01 14:26:23 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:34:04 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:34:04 | INFO     | tasks.cleanup:<module>:104 - Cleanup scheduler configured (will run daily at 2 AM)
+2026-01-01 14:34:04 | INFO     | main:startup_event:48 - File cleanup scheduler started (runs daily at 2 AM)
+2026-01-01 14:34:15 | INFO     | middleware:dispatch:16 - [2534020522944] GET / - Client: 127.0.0.1
+2026-01-01 14:34:15 | INFO     | middleware:dispatch:32 - [2534020522944] Completed - Status: 200 - Duration: 0.025s
+2026-01-01 14:34:17 | INFO     | middleware:dispatch:16 - [2534021225104] GET /favicon.ico - Client: 127.0.0.1
+2026-01-01 14:34:17 | INFO     | middleware:dispatch:32 - [2534021225104] Completed - Status: 404 - Duration: 0.001s
+2026-01-01 14:34:22 | INFO     | middleware:dispatch:16 - [2534020331664] GET /docs - Client: 127.0.0.1
+2026-01-01 14:34:22 | INFO     | middleware:dispatch:32 - [2534020331664] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 14:34:22 | INFO     | middleware:dispatch:16 - [2534021319120] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 14:34:22 | INFO     | middleware:dispatch:32 - [2534021319120] Completed - Status: 200 - Duration: 0.028s
+2026-01-01 14:35:18 | INFO     | middleware:dispatch:16 - [2534021321552] POST /auth/login - Client: 127.0.0.1
+2026-01-01 14:35:18 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 14:35:18 | INFO     | routers.auth:login:349 - User logged in: abhi
+2026-01-01 14:35:18 | INFO     | middleware:dispatch:32 - [2534021321552] Completed - Status: 200 - Duration: 0.165s
+2026-01-01 14:35:29 | INFO     | middleware:dispatch:16 - [2534021470192] GET /files/list/ - Client: 127.0.0.1
+2026-01-01 14:35:29 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:35:29 | ERROR    | middleware:dispatch:45 - [2534021470192] Error processing request - Duration: 0.057s
+Error: (sqlite3.OperationalError) no such column: file.batch_id
+[SQL: SELECT file.id, file.original_name, file.stored_name, file.file_type, file.file_size, file.uploaded_at, file.is_deleted, file.deleted_at, file.batch_id, file.user_id 
+FROM file 
+WHERE file.user_id = ? AND file.is_deleted = 0
+ LIMIT ? OFFSET ?]
+[parameters: (2, 50, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback:
+Traceback (most recent call last):
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: file.batch_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Python\file_api\middleware.py", line 26, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Python\file_api\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Python\file_api\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Python\file_api\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Python\file_api\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\file_api\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\file_api\venv\Lib\site-packages\anyio\to_thread.py", line 61, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2525, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Python\file_api\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Python\file_api\routers\files.py", line 260, in list_files
+    files = session.exec(query.offset(skip).limit(limit)).all()
+            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlmodel\orm\session.py", line 81, in exec
+    results = super().execute(
+        statement,
+    ...<4 lines>...
+        _add_event=_add_event,
+    )
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        conn,
+        ^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\orm\context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+        statement, params or {}, execution_options=execution_options
+    )
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Python\file_api\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: file.batch_id
+[SQL: SELECT file.id, file.original_name, file.stored_name, file.file_type, file.file_size, file.uploaded_at, file.is_deleted, file.deleted_at, file.batch_id, file.user_id 
+FROM file 
+WHERE file.user_id = ? AND file.is_deleted = 0
+ LIMIT ? OFFSET ?]
+[parameters: (2, 50, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+2026-01-01 14:37:46 | INFO     | middleware:dispatch:16 - [2534021753824] GET /files/list/ - Client: 127.0.0.1
+2026-01-01 14:37:46 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:37:46 | INFO     | middleware:dispatch:32 - [2534021753824] Completed - Status: 200 - Duration: 0.054s
+2026-01-01 14:38:50 | INFO     | middleware:dispatch:16 - [2534021756000] POST /files/upload/ - Client: 127.0.0.1
+2026-01-01 14:38:50 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:38:50 | INFO     | routers.files:upload_file:74 - File uploaded: p3.jpg by abhi with token A1
+2026-01-01 14:38:50 | INFO     | middleware:dispatch:32 - [2534021756000] Completed - Status: 200 - Duration: 0.055s
+2026-01-01 14:39:13 | INFO     | middleware:dispatch:16 - [2534022514256] POST /files/upload/ - Client: 127.0.0.1
+2026-01-01 14:39:13 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:39:13 | INFO     | routers.files:upload_file:74 - File uploaded: p10.jpg by abhi with token 02
+2026-01-01 14:39:13 | INFO     | middleware:dispatch:32 - [2534022514256] Completed - Status: 200 - Duration: 0.060s
+2026-01-01 14:40:46 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:40:46 | INFO     | tasks.cleanup:<module>:104 - Cleanup scheduler configured (will run daily at 2 AM)
+2026-01-01 14:40:46 | INFO     | main:startup_event:48 - File cleanup scheduler started (runs daily at 2 AM)
+2026-01-01 14:41:17 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:41:17 | INFO     | tasks.cleanup:<module>:104 - Cleanup scheduler configured (will run daily at 2 AM)
+2026-01-01 14:41:17 | INFO     | main:startup_event:48 - File cleanup scheduler started (runs daily at 2 AM)
+2026-01-01 14:42:15 | INFO     | middleware:dispatch:16 - [2606819699616] GET /docs - Client: 127.0.0.1
+2026-01-01 14:42:15 | INFO     | middleware:dispatch:32 - [2606819699616] Completed - Status: 200 - Duration: 0.000s
+2026-01-01 14:42:15 | INFO     | middleware:dispatch:16 - [2606820477200] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 14:42:15 | INFO     | middleware:dispatch:32 - [2606820477200] Completed - Status: 200 - Duration: 0.062s
+2026-01-01 14:42:17 | INFO     | middleware:dispatch:16 - [2606820481360] GET /docs - Client: 127.0.0.1
+2026-01-01 14:42:17 | INFO     | middleware:dispatch:32 - [2606820481360] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 14:42:18 | INFO     | middleware:dispatch:16 - [2606820675216] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 14:42:18 | INFO     | middleware:dispatch:32 - [2606820675216] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 14:42:31 | INFO     | middleware:dispatch:16 - [2606819652448] GET /files/download/02 - Client: 127.0.0.1
+2026-01-01 14:42:31 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:42:33 | INFO     | routers.files:download_by_batch_token:467 - File downloaded: p10.jpg by abhi via token 02
+2026-01-01 14:42:33 | INFO     | middleware:dispatch:32 - [2606819652448] Completed - Status: 200 - Duration: 1.652s
+2026-01-01 14:44:58 | INFO     | logging_config:<module>:42 - Logging configured successfully
+2026-01-01 14:44:58 | INFO     | tasks.cleanup:<module>:104 - Cleanup scheduler configured (will run daily at 2 AM)
+2026-01-01 14:44:58 | INFO     | main:startup_event:48 - File cleanup scheduler started (runs daily at 2 AM)
+2026-01-01 14:45:23 | INFO     | middleware:dispatch:16 - [2094444637088] GET /auth/me - Client: 127.0.0.1
+2026-01-01 14:45:23 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:45:23 | INFO     | middleware:dispatch:32 - [2094444637088] Completed - Status: 200 - Duration: 0.031s
+2026-01-01 14:45:54 | INFO     | middleware:dispatch:16 - [2094445488528] POST /files/upload-multiple/ - Client: 127.0.0.1
+2026-01-01 14:45:54 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:45:54 | INFO     | routers.files:upload_multiple:234 - 3 files uploaded by abhi with batch token X7BKESNN
+2026-01-01 14:45:54 | INFO     | middleware:dispatch:32 - [2094445488528] Completed - Status: 200 - Duration: 0.531s
+2026-01-01 14:46:24 | INFO     | middleware:dispatch:16 - [2094445490128] POST /files/upload-multiple/ - Client: 127.0.0.1
+2026-01-01 14:46:24 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:46:24 | INFO     | routers.files:upload_multiple:234 - 3 files uploaded by abhi with batch token LRMXQIVI
+2026-01-01 14:46:24 | INFO     | middleware:dispatch:32 - [2094445490128] Completed - Status: 200 - Duration: 0.149s
+2026-01-01 14:47:00 | INFO     | middleware:dispatch:16 - [2094445663664] POST /auth/register - Client: 127.0.0.1
+2026-01-01 14:47:00 | INFO     | middleware:dispatch:32 - [2094445663664] Completed - Status: 400 - Duration: 0.027s
+2026-01-01 14:47:07 | INFO     | middleware:dispatch:16 - [2094445671568] POST /auth/register - Client: 127.0.0.1
+2026-01-01 14:47:07 | INFO     | middleware:dispatch:32 - [2094445671568] Completed - Status: 400 - Duration: 0.005s
+2026-01-01 14:47:14 | INFO     | middleware:dispatch:16 - [2094445654768] POST /auth/register - Client: 127.0.0.1
+2026-01-01 14:47:14 | INFO     | routers.auth:register:306 - User registered: krupa
+2026-01-01 14:47:14 | INFO     | middleware:dispatch:32 - [2094445654768] Completed - Status: 200 - Duration: 0.159s
+2026-01-01 14:47:28 | INFO     | middleware:dispatch:16 - [2094446627296] POST /auth/login - Client: 127.0.0.1
+2026-01-01 14:47:28 | DEBUG    | routers.auth:set_auth_cookies:135 - Auth cookies set successfully
+2026-01-01 14:47:28 | INFO     | routers.auth:login:349 - User logged in: krupa
+2026-01-01 14:47:28 | INFO     | middleware:dispatch:32 - [2094446627296] Completed - Status: 200 - Duration: 0.236s
+2026-01-01 14:47:32 | INFO     | middleware:dispatch:16 - [2094446628928] GET /docs - Client: 127.0.0.1
+2026-01-01 14:47:32 | INFO     | middleware:dispatch:32 - [2094446628928] Completed - Status: 200 - Duration: 0.001s
+2026-01-01 14:47:32 | INFO     | middleware:dispatch:16 - [2094447086160] GET /openapi.json - Client: 127.0.0.1
+2026-01-01 14:47:32 | INFO     | middleware:dispatch:32 - [2094447086160] Completed - Status: 200 - Duration: 0.051s
+2026-01-01 14:47:44 | INFO     | middleware:dispatch:16 - [2094445188944] GET /files/download/LRMXQIVI - Client: 127.0.0.1
+2026-01-01 14:47:44 | DEBUG    | routers.auth:get_token_from_cookie_or_header:152 - Token retrieved from cookie
+2026-01-01 14:47:44 | INFO     | routers.files:download_by_batch_token:501 - Batch downloaded: LRMXQIVI (3 files) by krupa
+2026-01-01 14:47:44 | INFO     | middleware:dispatch:32 - [2094445188944] Completed - Status: 200 - Duration: 0.083s
